@@ -1,0 +1,1010 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Грузовое такси с гидробортом в Минске, ИП Шкель</title>
+<meta name="description" content="Перевозка станков, сейфов, поддонов и мебели с гидробортом и рохлей. Минск, РБ, РФ. Доставка на склады Wildberries и OZON. Тел. +375 29 360-36-03">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Грузовое такси с гидробортом в Минске">
+<meta property="og:description" content="Гидроборт и рохля в машине. Станки, сейфы, поддоны, мебель, переезды. Минск, РБ, РФ.">
+<meta property="og:locale" content="ru_BY">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2316181A'/%3E%3Crect x='6' y='16' width='20' height='3' fill='%23C2410C'/%3E%3Crect x='6' y='11' width='14' height='3' fill='%23EDEAE4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MovingCompany",
+  "name": "ИП Шкель Максим Фомич, грузоперевозки с гидробортом",
+  "description": "Грузовое такси и грузоперевозки с гидробортом и рохлей. Минск, Беларусь, Россия. Доставка на склады Wildberries и OZON, с СВХ и таможни, из аэропорта.",
+  "telephone": "+375293603603",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Минск",
+    "addressRegion": "Фрунзенский район",
+    "addressCountry": "BY"
+  },
+  "areaServed": ["Минск", "Беларусь", "Россия"],
+  "knowsLanguage": "ru"
+}
+</script>
+<style>
+:root{
+  --ink:#16181A;
+  --ink-soft:#4A4F54;
+  --paper:#EDEAE4;
+  --paper-2:#E2DDD4;
+  --line:rgba(22,24,26,.12);
+  --line-soft:rgba(22,24,26,.08);
+  --accent:#C2410C;
+  --accent-dark:#8F2F09;
+  --accent-light:#E8703A;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  --ease:cubic-bezier(0.16,1,0.3,1);
+  --pad:clamp(20px,5vw,64px);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:'Golos Text',-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+  font-size:17px;
+  line-height:1.55;
+  font-weight:400;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+body::after{
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:9999;
+  pointer-events:none;
+  opacity:.035;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,p,ul,ol,figure{margin:0}
+ul,ol{padding:0;list-style:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+img,svg{display:block;max-width:100%}
+
+.wrap{max-width:1280px;margin:0 auto;padding:0 var(--pad)}
+.label{
+  font-family:var(--mono);
+  font-size:11px;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--ink-soft);
+}
+.hair{border-top:1px solid var(--line)}
+.soft{border-top:1px solid var(--line-soft)}
+
+/* header */
+.hdr{
+  position:sticky;top:0;z-index:100;
+  background:var(--paper);
+  border-bottom:1px solid var(--line);
+}
+.hdr-in{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:24px;min-height:72px;
+}
+.logo{display:flex;flex-direction:column;gap:2px;flex-shrink:0}
+.logo b{font-size:19px;font-weight:700;letter-spacing:.06em}
+.logo span{font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft)}
+.nav{display:flex;gap:28px;align-items:center}
+.nav a{
+  font-size:15px;color:var(--ink-soft);
+  padding:6px 0;border-bottom:1px solid transparent;
+  transition:color 180ms var(--ease),border-color 180ms var(--ease);
+}
+.nav a:hover{color:var(--ink);border-color:var(--line)}
+.nav a[aria-current="page"]{color:var(--ink);border-color:var(--accent)}
+.hdr-tel{
+  display:flex;flex-direction:column;align-items:flex-end;gap:2px;
+  font-family:var(--mono);font-size:15px;letter-spacing:.02em;
+}
+.hdr-tel span{font-family:'Golos Text',sans-serif;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft)}
+.hdr-tel:hover{color:var(--accent)}
+.burger{display:none;width:44px;height:44px;align-items:center;justify-content:center;border:1px solid var(--line)}
+.burger i{display:block;width:18px;height:1px;background:var(--ink);position:relative}
+.burger i::before,.burger i::after{content:"";position:absolute;left:0;width:18px;height:1px;background:var(--ink)}
+.burger i::before{top:-6px}.burger i::after{top:6px}
+.mnav{display:none;border-bottom:1px solid var(--line);background:var(--paper)}
+.mnav.open{display:block}
+.mnav a{display:block;padding:16px 0;border-top:1px solid var(--line-soft);font-size:18px}
+.mnav .tel{font-family:var(--mono);color:var(--accent)}
+
+/* hero */
+.hero{background:var(--ink);color:var(--paper);padding:clamp(56px,9vw,120px) 0 clamp(48px,7vw,96px)}
+.hero .label{color:rgba(237,234,228,.55)}
+.hero-grid{display:grid;grid-template-columns:7fr 5fr;gap:clamp(32px,5vw,80px);align-items:end}
+h1{
+  font-size:clamp(38px,5.6vw,76px);
+  line-height:1.02;
+  letter-spacing:-.02em;
+  font-weight:600;
+  margin-top:20px;
+  max-width:15ch;
+}
+.hero p.lead{
+  margin-top:28px;font-size:clamp(17px,1.4vw,20px);
+  color:rgba(237,234,228,.78);max-width:44ch;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
+.btn{
+  display:inline-flex;align-items:center;gap:10px;
+  padding:16px 26px;font-size:16px;font-weight:500;
+  background:var(--accent);color:#fff;
+  transition:background 180ms var(--ease),transform 180ms var(--ease);
+}
+.btn:hover{background:var(--accent-dark)}
+.btn:active{transform:translateY(1px)}
+.btn-ghost{background:transparent;color:var(--paper);border:1px solid rgba(237,234,228,.3)}
+.btn-ghost:hover{background:rgba(237,234,228,.08);border-color:rgba(237,234,228,.55)}
+.btn-dark{background:var(--ink);color:var(--paper)}
+.btn-dark:hover{background:#000}
+
+/* truck scheme */
+.scheme{margin-top:8px}
+.scheme svg{width:100%;height:auto}
+.scheme text{font-family:var(--mono);font-size:9px;letter-spacing:.1em;fill:rgba(237,234,228,.5);text-transform:uppercase}
+.scheme .body-line{fill:none;stroke:rgba(237,234,228,.55);stroke-width:1.5}
+.scheme .thin{fill:none;stroke:rgba(237,234,228,.22);stroke-width:1}
+.scheme .accent{fill:none;stroke:var(--accent-light);stroke-width:1.5}
+.scheme .wheel{fill:none;stroke:rgba(237,234,228,.55);stroke-width:1.5}
+.scheme .fill-dark{fill:rgba(237,234,228,.06)}
+#lift,#pallet{transition:transform 900ms var(--ease)}
+.scheme.live #lift{transform:translateY(0) rotate(0deg)}
+.scheme.live #pallet{transform:translate(0,0)}
+#lift{transform:translateY(-14px)}
+#pallet{transform:translate(-40px,6px)}
+
+/* facts */
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line)}
+.fact{padding:32px 24px 36px;border-right:1px solid var(--line-soft)}
+.fact:last-child{border-right:0}
+.fact b{display:block;font-size:18px;font-weight:600;margin-bottom:8px}
+.fact p{font-size:15px;color:var(--ink-soft);max-width:30ch}
+
+/* sections */
+section{padding:clamp(56px,8vw,120px) 0}
+.sec-head{display:grid;grid-template-columns:7fr 5fr;gap:clamp(24px,5vw,72px);align-items:end;margin-bottom:clamp(32px,4vw,56px)}
+h2{font-size:clamp(26px,3.4vw,44px);line-height:1.08;letter-spacing:-.015em;font-weight:600;margin-top:16px;max-width:20ch}
+.sec-head p{color:var(--ink-soft);font-size:16px;max-width:38ch}
+
+/* service rows */
+.svc{border-top:1px solid var(--line)}
+.svc-row{
+  display:grid;grid-template-columns:44px 5fr 5fr 24px;
+  gap:clamp(12px,2vw,32px);align-items:baseline;
+  padding:26px 0;border-bottom:1px solid var(--line-soft);
+  transition:background 180ms var(--ease),padding-left 180ms var(--ease);
+}
+a.svc-row:hover{background:rgba(22,24,26,.035);padding-left:10px}
+.svc-row .num{font-family:var(--mono);font-size:12px;color:var(--ink-soft)}
+.svc-row b{font-size:clamp(18px,1.9vw,22px);font-weight:500;letter-spacing:-.01em}
+.svc-row p{font-size:15px;color:var(--ink-soft)}
+.svc-row .arr{font-family:var(--mono);color:var(--accent);opacity:0;transition:opacity 180ms var(--ease)}
+a.svc-row:hover .arr{opacity:1}
+.svc-row.static .arr{opacity:0}
+
+/* two column text */
+.split{display:grid;grid-template-columns:7fr 5fr;gap:clamp(32px,5vw,80px)}
+.split.rev{grid-template-columns:5fr 7fr}
+.note{border-left:1px solid var(--accent);padding-left:20px;font-size:15px;color:var(--ink-soft);max-width:34ch}
+.note b{display:block;color:var(--ink);font-weight:600;margin-bottom:6px;font-size:16px}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line);margin-top:40px}
+.step{padding:28px 28px 8px 0;border-right:1px solid var(--line-soft)}
+.step:last-child{border-right:0;padding-right:0}
+.step .num{font-family:var(--mono);font-size:12px;color:var(--accent);letter-spacing:.1em}
+.step b{display:block;margin:14px 0 8px;font-size:18px;font-weight:600}
+.step p{font-size:15px;color:var(--ink-soft)}
+
+/* destination list */
+.dest{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+.dest div{padding:22px 20px 22px 0;border-bottom:1px solid var(--line-soft);font-size:16px;display:flex;align-items:baseline;gap:12px}
+.dest div span{font-family:var(--mono);font-size:11px;color:var(--ink-soft)}
+
+/* cta band */
+.band{background:var(--paper-2);padding:clamp(48px,7vw,96px) 0}
+.band-in{display:grid;grid-template-columns:7fr 5fr;gap:clamp(24px,5vw,72px);align-items:center}
+.band h2{margin-top:0;max-width:24ch}
+.tel-big{font-family:var(--mono);font-size:clamp(24px,3.2vw,38px);letter-spacing:-.01em;display:inline-block;border-bottom:1px solid var(--accent);padding-bottom:6px}
+.tel-big:hover{color:var(--accent)}
+.band .who{margin-top:18px;font-size:15px;color:var(--ink-soft)}
+
+/* page hero (inner) */
+.phero{padding:clamp(48px,7vw,96px) 0 clamp(32px,4vw,56px);border-bottom:1px solid var(--line)}
+.phero h1{font-size:clamp(32px,4.6vw,60px);margin-top:18px;max-width:18ch;color:var(--ink)}
+.phero p{margin-top:24px;font-size:clamp(16px,1.4vw,19px);color:var(--ink-soft);max-width:52ch}
+.crumbs{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)}
+.crumbs a:hover{color:var(--accent)}
+
+/* includes list */
+.inc li{
+  padding:16px 0;border-bottom:1px solid var(--line-soft);
+  display:grid;grid-template-columns:20px 1fr;gap:14px;font-size:16px;
+}
+.inc li::before{content:"";width:8px;height:1px;background:var(--accent);margin-top:12px}
+
+/* objects grid */
+.obj{display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(24px,5vw,72px)}
+.obj li{padding:20px 0;border-bottom:1px solid var(--line-soft)}
+.obj b{display:block;font-size:17px;font-weight:500;margin-bottom:4px}
+.obj p{font-size:15px;color:var(--ink-soft)}
+
+/* price factors */
+.pf{width:100%;border-collapse:collapse}
+.pf tr{border-bottom:1px solid var(--line-soft)}
+.pf td{padding:20px 0;vertical-align:top;font-size:16px}
+.pf td:first-child{width:38%;font-weight:500;padding-right:24px}
+.pf td:last-child{color:var(--ink-soft)}
+
+/* related */
+.related{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+.related a{padding:24px 24px 24px 0;border-right:1px solid var(--line-soft);display:block}
+.related a:last-child{border-right:0}
+.related b{display:block;font-size:16px;font-weight:500;margin-bottom:6px}
+.related span{font-size:14px;color:var(--ink-soft)}
+.related a:hover b{color:var(--accent)}
+
+/* footer */
+.ftr{background:var(--ink);color:rgba(237,234,228,.7);padding:clamp(48px,6vw,80px) 0 32px;margin-top:0}
+.ftr-grid{display:grid;grid-template-columns:5fr 4fr 3fr;gap:clamp(24px,4vw,56px)}
+.ftr .logo b{color:var(--paper)}
+.ftr .logo span{color:rgba(237,234,228,.45)}
+.ftr h3{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:rgba(237,234,228,.45);margin-bottom:16px}
+.ftr a:hover{color:var(--paper)}
+.ftr li{padding:6px 0;font-size:15px}
+.ftr .tel{font-family:var(--mono);font-size:18px;color:var(--paper)}
+.ftr-bot{margin-top:48px;padding-top:20px;border-top:1px solid rgba(237,234,228,.15);display:flex;justify-content:space-between;gap:16px;font-size:13px;flex-wrap:wrap}
+
+/* page transition */
+main{animation:pageIn 240ms var(--ease) both}
+@keyframes pageIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity 320ms var(--ease),transform 320ms var(--ease)}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:1000px){
+  .hero-grid,.sec-head,.split,.split.rev,.band-in,.ftr-grid{grid-template-columns:1fr}
+  .facts{grid-template-columns:1fr 1fr}
+  .fact:nth-child(2){border-right:0}
+  .fact{border-bottom:1px solid var(--line-soft)}
+  .steps{grid-template-columns:1fr}
+  .step{border-right:0;border-bottom:1px solid var(--line-soft);padding:24px 0}
+  .dest,.related{grid-template-columns:1fr 1fr}
+  .obj{grid-template-columns:1fr}
+  .svc-row{grid-template-columns:32px 1fr 20px;row-gap:6px}
+  .svc-row p{grid-column:2/3}
+  .svc-row .arr{grid-column:3/4;grid-row:1}
+}
+@media (max-width:760px){
+  .nav{display:none}
+  .hdr-tel{display:none}
+  .burger{display:flex}
+  .dest,.related{grid-template-columns:1fr}
+  .related a{border-right:0;border-bottom:1px solid var(--line-soft);padding:20px 0}
+  h1{font-size:clamp(32px,8.6vw,44px)}
+  .tel-big{font-size:24px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.001ms !important;transition-duration:.001ms !important}
+  .reveal{opacity:1;transform:none}
+  #lift{transform:none}
+  #pallet{transform:none}
+}
+</style>
+</head>
+<body>
+
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <a class="logo" href="#/" aria-label="На главную">
+      <b>ШКЕЛЬ</b>
+      <span>грузоперевозки · Минск</span>
+    </a>
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="#/uslugi">Услуги</a>
+      <a href="#/obekty">Что возим</a>
+      <a href="#/ceny">Цены</a>
+      <a href="#/o-nas">О нас</a>
+      <a href="#/kontakty">Контакты</a>
+    </nav>
+    <a class="hdr-tel" href="tel:+375293603603">
+      <span>звоните</span>
+      +375 29 360-36-03
+    </a>
+    <button class="burger" id="burger" aria-label="Меню" aria-expanded="false"><i></i></button>
+  </div>
+  <div class="mnav" id="mnav">
+    <div class="wrap">
+      <a href="#/uslugi">Услуги</a>
+      <a href="#/obekty">Что возим</a>
+      <a href="#/ceny">Цены</a>
+      <a href="#/o-nas">О нас</a>
+      <a href="#/kontakty">Контакты</a>
+      <a class="tel" href="tel:+375293603603">+375 29 360-36-03</a>
+    </div>
+  </div>
+</header>
+
+<main id="app"></main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr-grid">
+      <div>
+        <div class="logo" style="margin-bottom:18px">
+          <b>ШКЕЛЬ</b>
+          <span>грузоперевозки · Минск</span>
+        </div>
+        <p style="font-size:15px;max-width:32ch">ИП Шкель Максим Фомич. Перевозки с гидробортом и рохлей: Минск, Беларусь, Россия.</p>
+      </div>
+      <div>
+        <h3>Разделы</h3>
+        <ul>
+          <li><a href="#/uslugi">Услуги</a></li>
+          <li><a href="#/obekty">Что возим</a></li>
+          <li><a href="#/ceny">Как считается цена</a></li>
+          <li><a href="#/o-nas">О нас</a></li>
+          <li><a href="#/kontakty">Контакты</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Связь</h3>
+        <ul>
+          <li><a class="tel" href="tel:+375293603603">+375 29 360-36-03</a></li>
+          <li>Минск, Фрунзенский район</li>
+          <li>Работаем по РБ и РФ</li>
+        </ul>
+      </div>
+    </div>
+    <div class="ftr-bot">
+      <span>ИП Шкель Максим Фомич, Минск</span>
+      <span>2026</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+
+  var PHONE_DISPLAY = "+375 29 360-36-03";
+  var PHONE_LINK = "tel:+375293603603";
+
+  /* ---------- данные ---------- */
+  var SERVICES = [
+    {slug:"gruzovoe-taksi", title:"Грузовое такси по Минску", line:"Машина с гидробортом на адрес: забрать груз и отвезти в точку выгрузки."},
+    {slug:"gidrobort", title:"Гидроборт, рохля, перегрузка", line:"Погрузка с земли без рампы и крана. Перегрузка из фуры и контейнера."},
+    {slug:"mezhgorod", title:"Перевозки по РБ и в Россию", line:"Область, областные города, межгород. Груз едет по маршруту без перегрузок."},
+    {slug:"tamozhnya", title:"СВХ, таможня, аэропорт", line:"Забираем груз после оформления, подаём машину в аэропорт."},
+    {slug:"sklady", title:"Склады Wildberries и OZON", line:"Доставка на склады маркетплейсов, на торговые точки, на выставки."},
+    {slug:"oborudovanie", title:"Станки, сейфы, оборудование", line:"Банкоматы, принтеры, холодильные витрины, кофейные аппараты, игровые автоматы."},
+    {slug:"pereezdy", title:"Переезды и грузчики", line:"Квартирные, офисные, дачные. Мебель, техника, оборудование."},
+    {slug:"moto", title:"Мотоциклы и садовая техника", line:"Мотоциклы, квадроциклы, садовая техника. Заезд в кузов по гидроборту."}
+  ];
+
+  function svcRow(s, i, staticRow){
+    var inner =
+      '<span class="num">' + (i+1 < 10 ? "0"+(i+1) : (i+1)) + '</span>' +
+      '<b>' + s.title + '</b>' +
+      '<p>' + s.line + '</p>' +
+      '<span class="arr">&#8599;</span>';
+    if(staticRow){
+      return '<li class="svc-row static">' + inner + '</li>';
+    }
+    return '<li><a class="svc-row" href="#/uslugi/' + s.slug + '">' + inner + '</a></li>';
+  }
+
+  function ctaBand(){
+    return '<section class="band"><div class="wrap band-in">' +
+      '<div>' +
+        '<span class="label">Заявка</span>' +
+        '<h2 style="margin-top:14px">Назовите адреса и вес. Скажем цену до выезда.</h2>' +
+      '</div>' +
+      '<div>' +
+        '<a class="tel-big" href="' + PHONE_LINK + '">' + PHONE_DISPLAY + '</a>' +
+        '<p class="who">ИП Шкель Максим Фомич · Минск, Фрунзенский район</p>' +
+        '<div style="margin-top:26px"><a class="btn btn-dark" href="' + PHONE_LINK + '">Позвонить сейчас</a></div>' +
+      '</div>' +
+    '</div></section>';
+  }
+
+  function truckScheme(){
+    return '<div class="scheme" id="scheme">' +
+      '<svg viewBox="0 0 560 210" role="img" aria-label="Схема машины с гидробортом: поддон поднимается с земли в кузов">' +
+        '<rect class="fill-dark" x="120" y="42" width="330" height="96"/>' +
+        '<path class="body-line" d="M120 42h330v96H120z"/>' +
+        '<path class="body-line" d="M120 42v96"/>' +
+        '<path class="body-line" d="M96 60c0-10 8-18 18-18h6v96H96z"/>' +
+        '<path class="body-line" d="M96 96h24"/>' +
+        '<path class="thin" d="M120 138h330"/>' +
+        '<path class="accent" d="M450 96h30"/>' +
+        '<g id="lift">' +
+          '<path class="accent" d="M450 96v42h26"/>' +
+          '<path class="thin" d="M450 138h26"/>' +
+        '</g>' +
+        '<g id="pallet">' +
+          '<rect x="470" y="126" width="34" height="12" fill="none" stroke="rgba(237,234,228,.55)" stroke-width="1.5"/>' +
+          '<path class="thin" d="M470 132h34"/>' +
+        '</g>' +
+        '<circle class="wheel" cx="170" cy="150" r="16"/>' +
+        '<circle class="wheel" cx="392" cy="150" r="16"/>' +
+        '<path class="thin" d="M186 150h190"/>' +
+        '<text x="120" y="30">кузов</text>' +
+        '<text x="440" y="86">гидроборт</text>' +
+        '<text x="470" y="158">поддон</text>' +
+        '<text x="96" y="180">рохля в кузове</text>' +
+        '<path class="thin" d="M120 166h0"/>' +
+      '</svg>' +
+    '</div>';
+  }
+
+  /* ---------- страницы ---------- */
+  var PAGES = {};
+
+  PAGES[""] = {
+    title:"Грузовое такси с гидробортом в Минске, ИП Шкель",
+    desc:"Перевозка станков, сейфов, поддонов и мебели с гидробортом и рохлей. Минск, РБ, РФ. Доставка на склады Wildberries и OZON. Тел. +375 29 360-36-03",
+    render:function(){
+      return '' +
+      '<section class="hero">' +
+        '<div class="wrap hero-grid">' +
+          '<div>' +
+            '<span class="label">Грузоперевозки · Минск, РБ, РФ</span>' +
+            '<h1>Грузовое такси с гидробортом в Минске</h1>' +
+            '<p class="lead">Станки, сейфы, поддоны, мебель, холодильники. Гидроборт и рохля в машине, грузчики по вызову. Забираем с земли, выгружаем там, где скажете.</p>' +
+            '<div class="hero-cta">' +
+              '<a class="btn" href="' + PHONE_LINK + '">Назвать адреса и вес</a>' +
+              '<a class="btn btn-ghost" href="#/uslugi">Список услуг</a>' +
+            '</div>' +
+          '</div>' +
+          '<div>' + truckScheme() + '</div>' +
+        '</div>' +
+      '</section>' +
+
+      '<div class="wrap"><div class="facts">' +
+        '<div class="fact"><b>Гидроборт в машине</b><p>Поддон заезжает в кузов с земли. Рампа, кран и погрузчик на складе не нужны.</p></div>' +
+        '<div class="fact"><b>Рохля в кузове</b><p>Перегружаем из фуры, контейнера или другой машины прямо на месте.</p></div>' +
+        '<div class="fact"><b>Минск, РБ, РФ</b><p>Город, область, межгород, склады маркетплейсов, СВХ, таможня, аэропорт.</p></div>' +
+        '<div class="fact"><b>Грузчики по вызову</b><p>Профессиональные грузчики работают на погрузке и выгрузке вместе с водителем.</p></div>' +
+      '</div></div>' +
+
+      '<section><div class="wrap">' +
+        '<div class="sec-head">' +
+          '<div><span class="label">Услуги</span><h2>Что возим</h2></div>' +
+          '<p>Если груза нет в списке, позвоните. Скажете вес и габариты, ответим, берёмся или нет.</p>' +
+        '</div>' +
+        '<ul class="svc">' + SERVICES.map(function(s,i){return svcRow(s,i,false);}).join("") + '</ul>' +
+      '</div></section>' +
+
+      '<section style="background:var(--paper-2)"><div class="wrap">' +
+        '<div class="split">' +
+          '<div>' +
+            '<span class="label">Цена</span>' +
+            '<h2 style="margin-top:14px">Из чего складывается стоимость</h2>' +
+            '<p style="margin-top:22px;color:var(--ink-soft);max-width:46ch">Цена зависит от четырёх вещей: адреса погрузки и выгрузки, вес и габариты груза, время работы и нужны ли грузчики. Сумму называем по телефону до выезда машины.</p>' +
+            '<div class="steps">' +
+              '<div class="step"><span class="num">01</span><b>Звонок</b><p>Говорите адреса, вес, габариты и на какое время нужна машина.</p></div>' +
+              '<div class="step"><span class="num">02</span><b>Цена</b><p>Считаем и называем сумму. Без доплат на месте за подъём и выгрузку.</p></div>' +
+              '<div class="step"><span class="num">03</span><b>Выезд</b><p>Машина приезжает, грузим, везём, выгружаем по адресу.</p></div>' +
+            '</div>' +
+          '</div>' +
+          '<div>' +
+            '<div class="note"><b>Груз тяжёлый для рук?</b>Для поддонов, станков и сейфов есть гидроборт и рохля. Скажите вес, проверим, подходит ли машина.</div>' +
+            '<div class="note" style="margin-top:32px"><b>Нужна выгрузка на этаже?</b>Скажите этаж, лифт и вес. Это влияет на число грузчиков и время.</div>' +
+          '</div>' +
+        '</div>' +
+      '</div></section>' +
+
+      '<section><div class="wrap">' +
+        '<div class="sec-head">' +
+          '<div><span class="label">География</span><h2>Куда доставляем</h2></div>' +
+          '<p>Работаем по Минску и области, по Беларуси и в Россию. Отдельно возим грузы со складов временного хранения и из аэропорта.</p>' +
+        '</div>' +
+        '<div class="dest">' +
+          '<div><span>01</span>Минск и пригород</div>' +
+          '<div><span>02</span>Минская область</div>' +
+          '<div><span>03</span>Областные города РБ</div>' +
+          '<div><span>04</span>Российская Федерация</div>' +
+          '<div><span>05</span>СВХ и таможня</div>' +
+          '<div><span>06</span>Аэропорт: туда и обратно</div>' +
+          '<div><span>07</span>Склады Wildberries</div>' +
+          '<div><span>08</span>Склады OZON</div>' +
+          '<div><span>09</span>Торговые точки и выставки</div>' +
+        '</div>' +
+      '</div></section>' +
+
+      ctaBand();
+    }
+  };
+
+  PAGES["uslugi"] = {
+    title:"Услуги грузоперевозок с гидробортом, Минск",
+    desc:"Грузовое такси, межгород по РБ и РФ, перевозка оборудования и переезды с гидробортом и рохлей. Минск. Тел. +375 29 360-36-03",
+    render:function(){
+      return '' +
+      '<section class="phero"><div class="wrap">' +
+        '<span class="crumbs"><a href="#/">Главная</a> / Услуги</span>' +
+        '<h1>Восемь видов перевозок</h1>' +
+        '<p>Каждая услуга решает конкретную задачу: довезти, перегрузить, поднять с земли, выгрузить на складе. Ниже то, что берём в работу.</p>' +
+      '</div></section>' +
+      '<section><div class="wrap">' +
+        '<ul class="svc">' + SERVICES.map(function(s,i){return svcRow(s,i,false);}).join("") + '</ul>' +
+        '<div class="note" style="margin-top:48px;max-width:52ch"><b>Нет вашей задачи в списке?</b>Возим и разовые грузы: один станок, один сейф, один поддон. Позвоните и опишите груз.</div>' +
+      '</div></section>' +
+      ctaBand();
+    }
+  };
+
+  function detail(cfg){
+    return {
+      title:cfg.title,
+      desc:cfg.desc,
+      render:function(){
+        return '' +
+        '<section class="phero"><div class="wrap">' +
+          '<span class="crumbs"><a href="#/">Главная</a> / <a href="#/uslugi">Услуги</a> / ' + cfg.crumb + '</span>' +
+          '<h1>' + cfg.h1 + '</h1>' +
+          '<p>' + cfg.intro + '</p>' +
+          '<div style="margin-top:30px"><a class="btn" href="' + PHONE_LINK + '">' + cfg.ctaText + '</a></div>' +
+        '</div></section>' +
+        '<section><div class="wrap split">' +
+          '<div>' +
+            '<span class="label">Что входит</span>' +
+            '<ul class="inc" style="margin-top:18px">' + cfg.inc.map(function(x){return '<li><span>'+x+'</span></li>';}).join("") + '</ul>' +
+          '</div>' +
+          '<div>' + cfg.notes.map(function(n){return '<div class="note" style="margin-bottom:28px"><b>'+n.t+'</b>'+n.d+'</div>';}).join("") + '</div>' +
+        '</div></section>' +
+        '<section style="padding-top:0"><div class="wrap">' +
+          '<div class="sec-head"><div><span class="label">Ещё</span><h2>Что рядом</h2></div><p>Часто берут вместе с этой услугой.</p></div>' +
+          '<div class="related">' + cfg.related.map(function(r){
+            return '<a href="#/uslugi/'+r.slug+'"><b>'+r.title+'</b><span>'+r.line+'</span></a>';
+          }).join("") + '</div>' +
+        '</div></section>' +
+        ctaBand();
+      }
+    };
+  }
+
+  PAGES["uslugi/gruzovoe-taksi"] = detail({
+    title:"Грузовое такси по Минску с гидробортом",
+    desc:"Машина с гидробортом на адрес: перевезти станок, поддон, мебель или технику по Минску. Цена по телефону до выезда. +375 29 360-36-03",
+    crumb:"Грузовое такси",
+    h1:"Машина приезжает на адрес и забирает груз",
+    intro:"Грузовое такси по Минску: приезжаем к вам, грузим и везём в точку выгрузки. Гидроборт и рохля в машине, поэтому поддон весом в сотни килограммов не нужно тащить на руках.",
+    ctaText:"Вызвать машину",
+    inc:[
+      "Подача машины по адресу в Минске",
+      "Погрузка через гидроборт с земли",
+      "Рохля для поддонов и тяжёлых ящиков",
+      "Перевозка по городу и в пригород",
+      "Выгрузка по адресу, в том числе без рампы",
+      "Грузчики по вызову"
+    ],
+    notes:[
+      {t:"Сколько ждать машину", d:"Скажите адрес и время. Подтвердим, на какое время подадим машину, и назовём цену."},
+      {t:"Что сказать по телефону", d:"Адрес погрузки, адрес выгрузки, вес груза, габариты, есть ли лифт или рампа. Этого хватает для расчёта."}
+    ],
+    related:[
+      {slug:"gidrobort", title:"Гидроборт и рохля", line:"Погрузка без рампы и крана"},
+      {slug:"pereezdy", title:"Переезды и грузчики", line:"Квартира, офис, дача"},
+      {slug:"oborudovanie", title:"Оборудование", line:"Станки, сейфы, банкоматы"}
+    ]
+  });
+
+  PAGES["uslugi/gidrobort"] = detail({
+    title:"Перевозка с гидробортом и рохлей, Минск",
+    desc:"Погрузка с земли без рампы и крана. Гидроборт и рохля в машине, перегрузка из фуры и контейнера. Минск, РБ, РФ.",
+    crumb:"Гидроборт и рохля",
+    h1:"Гидроборт заменяет рампу, кран и погрузчик",
+    intro:"Гидроборт поднимает поддон с земли в кузов. Рохля двигает груз внутри кузова и на складе. Вместе они закрывают случай, когда на площадке нет ни рампы, ни техники, а груз руками не поднять.",
+    ctaText:"Обсудить погрузку",
+    inc:[
+      "Подъём поддона с земли в кузов",
+      "Погрузка там, где нет рампы и пандуса",
+      "Перегрузка товара из фуры в машину",
+      "Перегрузка из контейнера и с другой машины",
+      "Рохля для перемещения груза на складе",
+      "Работа на складах без своей техники"
+    ],
+    notes:[
+      {t:"Когда это нужно", d:"Поддон на асфальте, а рампы нет. Из фуры надо перегрузить в машину поменьше. Груз тяжёлый для рук, но нормальный для рохли."},
+      {t:"Что уточняем", d:"Вес груза, тип поддона, высоту выгрузки, покрытие площадки. От этого зависит, пройдёт груз по гидроборту или нужен другой вариант."}
+    ],
+    related:[
+      {slug:"gruzovoe-taksi", title:"Грузовое такси", line:"Машина на адрес по Минску"},
+      {slug:"oborudovanie", title:"Станки и сейфы", line:"Тяжёлое оборудование"},
+      {slug:"sklady", title:"Склады маркетплейсов", line:"Доставка и перегрузка"}
+    ]
+  });
+
+  PAGES["uslugi/mezhgorod"] = detail({
+    title:"Грузоперевозки по Беларуси и в Россию",
+    desc:"Межгород из Минска: область, областные города Беларуси, Россия. Перевозки с гидробортом, документы на маршрут. +375 29 360-36-03",
+    crumb:"РБ и РФ",
+    h1:"Межгород по Беларуси и в Россию",
+    intro:"Возим грузы из Минска по области, в областные города и в Россию. Груз едет в одной машине, без перегрузок на промежуточных складах.",
+    ctaText:"Посчитать маршрут",
+    inc:[
+      "Перевозки по Минской области",
+      "Областные города Беларуси",
+      "Междугородние перевозки в Россию",
+      "Документы на перевозку по маршруту",
+      "Гидроборт на погрузке и на выгрузке",
+      "Перегрузка на месте, если нужно"
+    ],
+    notes:[
+      {t:"Расчёт маршрута", d:"Назовите адреса, вес и желаемую дату. Посчитаем время в пути и цену, включая обратную загрузку, если она есть."},
+      {t:"Документы", d:"Оформляем перевозку по маршруту: товарно-транспортные документы на груз и рейс."}
+    ],
+    related:[
+      {slug:"tamozhnya", title:"Таможня и аэропорт", line:"Грузы после оформления"},
+      {slug:"gruzovoe-taksi", title:"Грузовое такси", line:"По городу и пригороду"},
+      {slug:"sklady", title:"Склады маркетплейсов", line:"Wildberries и OZON"}
+    ]
+  });
+
+  PAGES["uslugi/tamozhnya"] = detail({
+    title:"Доставка грузов с СВХ, таможни и аэропорта",
+    desc:"Забираем груз со склада временного хранения и таможни, доставляем в аэропорт и встречаем груз из аэропорта. Минск. +375 29 360-36-03",
+    crumb:"СВХ, таможня, аэропорт",
+    h1:"Грузы со СВХ, таможни и из аэропорта",
+    intro:"Забираем груз после оформления со склада временного хранения или таможенного терминала и везём на ваш склад. Отдельно возим в аэропорт и встречаем груз из аэропорта.",
+    ctaText:"Заказать доставку",
+    inc:[
+      "Забор груза со СВХ",
+      "Забор с таможенных терминалов",
+      "Доставка груза в аэропорт",
+      "Встреча груза из аэропорта",
+      "Доставка на склад или в торговую точку",
+      "Перегрузка на месте, если груз не влезает целиком"
+    ],
+    notes:[
+      {t:"Подача машины по времени", d:"Выдача груза зависит от оформления. Скажите, когда ожидается выдача, и мы подгоним время подачи машины под этот момент."},
+      {t:"Что подготовить", d:"Документы на груз, номер поставки или накладной, адрес выгрузки и контакт человека, который принимает груз."}
+    ],
+    related:[
+      {slug:"mezhgorod", title:"РБ и РФ", line:"Межгород по маршруту"},
+      {slug:"sklady", title:"Склады маркетплейсов", line:"WB, OZON, торговые точки"},
+      {slug:"gidrobort", title:"Гидроборт и рохля", line:"Погрузка без рампы"}
+    ]
+  });
+
+  PAGES["uslugi/sklady"] = detail({
+    title:"Доставка на склады Wildberries и OZON",
+    desc:"Доставка товара на склады Wildberries и OZON, на торговые точки и выставки. Перегрузка на месте. Минск, РБ. +375 29 360-36-03",
+    crumb:"Склады и торговые точки",
+    h1:"Склады маркетплейсов, торговые точки, выставки",
+    intro:"Возим товар на склады Wildberries и OZON, развозим по торговым точкам и обслуживаем выставки. На складе работаем с поддонами и коробами, перегружаем на месте, если нужно разделить поставку.",
+    ctaText:"Согласовать доставку",
+    inc:[
+      "Доставка на склады Wildberries",
+      "Доставка на склады OZON",
+      "Доставка товара по торговым точкам",
+      "Транспортное обслуживание выставок",
+      "Перегрузка и разделение поставки",
+      "Подача машины к нужному окну на складе"
+    ],
+    notes:[
+      {t:"Окно на складе", d:"Скажите дату, время окна и номер поставки. Машина приедет к этому времени, чтобы поставку приняли без ожидания в очереди."},
+      {t:"Выставки", d:"Возим оборудование и стенды на площадку и обратно. Скажите время монтажа, под него построим график."}
+    ],
+    related:[
+      {slug:"tamozhnya", title:"Таможня и аэропорт", line:"Груз после оформления"},
+      {slug:"oborudovanie", title:"Оборудование", line:"Холодильники, аппараты, станки"},
+      {slug:"gidrobort", title:"Гидроборт и рохля", line:"Погрузка без рампы"}
+    ]
+  });
+
+  PAGES["uslugi/oborudovanie"] = detail({
+    title:"Перевозка станков, сейфов и оборудования, Минск",
+    desc:"Перевозка станков, сейфов, банкоматов, принтеров, холодильного и кофейного оборудования, игровых автоматов с гидробортом. Минск.",
+    crumb:"Оборудование",
+    h1:"Станки, сейфы, банкоматы, торговое оборудование",
+    intro:"Перевозим оборудование, которое нельзя кантовать и трудно поднять: станки, сейфы, банкоматы, принтеры, холодильные витрины, кофейные аппараты, игровые автоматы.",
+    ctaText:"Согласовать перевозку",
+    inc:[
+      "Перевозка станков",
+      "Перевозка сейфов и банкоматов",
+      "Перевозка принтеров и оргтехники",
+      "Перевозка холодильного оборудования",
+      "Перевозка кофейных аппаратов",
+      "Перевозка игровых автоматов",
+      "Перегрузка из фуры на месте"
+    ],
+    notes:[
+      {t:"Что важно для станка", d:"Вес, габариты, точка установки: пол, пандус, ширина проёма. От этого зависит, пройдёт груз в дверь и встанет ли машина близко."},
+      {t:"Сейфы и банкоматы", d:"Скажите вес и этаж установки, есть ли лифт. Для таких грузов заранее считаем число грузчиков и время работы."}
+    ],
+    related:[
+      {slug:"gidrobort", title:"Гидроборт и рохля", line:"Подъём с земли в кузов"},
+      {slug:"pereezdy", title:"Переезды и грузчики", line:"Мебель, техника, офис"},
+      {slug:"sklady", title:"Склады и точки", line:"Доставка на маркетплейсы"}
+    ]
+  });
+
+  PAGES["uslugi/pereezdy"] = detail({
+    title:"Квартирные и офисные переезды в Минске",
+    desc:"Квартирные, офисные и дачные переезды: мебель, бытовая техника, оборудование. Грузчики и гидроборт. Минск. +375 29 360-36-03",
+    crumb:"Переезды и грузчики",
+    h1:"Переезды: квартира, офис, дача",
+    intro:"Перевозим мебель, бытовую технику и оборудование при переезде. Грузчики работают на погрузке и выгрузке, гидроборт поднимает тяжёлое с земли в кузов.",
+    ctaText:"Заказать переезд",
+    inc:[
+      "Квартирные переезды",
+      "Офисные переезды",
+      "Дачные переезды",
+      "Перевозка мебели и бытовой техники",
+      "Перевозка оборудования из офиса",
+      "Услуги профессиональных грузчиков",
+      "Выгрузка без рампы, через гидроборт"
+    ],
+    notes:[
+      {t:"Что влияет на время", d:"Этаж, лифт, ширина проёма, объём вещей. Скажите это по телефону, и мы назовём время и число грузчиков."},
+      {t:"Офисный переезд", d:"Перевозим технику и мебель по адресам. Скажите, сколько рабочих мест и есть ли серверный шкаф."}
+    ],
+    related:[
+      {slug:"gruzovoe-taksi", title:"Грузовое такси", line:"Машина на адрес"},
+      {slug:"oborudovanie", title:"Оборудование", line:"Станки, сейфы, аппараты"},
+      {slug:"moto", title:"Мото и садовая техника", line:"Мотоциклы, квадроциклы"}
+    ]
+  });
+
+  PAGES["uslugi/moto"] = detail({
+    title:"Перевозка мотоциклов, квадроциклов, садовой техники",
+    desc:"Перевозка мотоциклов, квадроциклов и садовой техники с гидробортом. Минск, Беларусь. +375 29 360-36-03",
+    crumb:"Мото и садовая техника",
+    h1:"Мотоциклы, квадроциклы, садовая техника",
+    intro:"Перевозим мотоциклы, квадроциклы и садовую технику. Техника заезжает в кузов по гидроборту, без пандуса и без подъёма руками.",
+    ctaText:"Уточнить цену",
+    inc:[
+      "Перевозка мотоциклов",
+      "Перевозка квадроциклов",
+      "Перевозка садовой техники",
+      "Заезд техники в кузов по гидроборту",
+      "Перевозка по Минску и области",
+      "Перевозка по Беларуси и в Россию"
+    ],
+    notes:[
+      {t:"Что сказать", d:"Модель, вес и габариты техники, адреса погрузки и выгрузки. Скажите, едет ли техника своим ходом."},
+      {t:"Куда возим", d:"По Минску, области, в областные города и в Россию. Маршрут считаем по адресам."}
+    ],
+    related:[
+      {slug:"mezhgorod", title:"РБ и РФ", line:"Межгород по маршруту"},
+      {slug:"pereezdy", title:"Переезды", line:"Дача, квартира, офис"},
+      {slug:"gruzovoe-taksi", title:"Грузовое такси", line:"Машина на адрес"}
+    ]
+  });
+
+  PAGES["obekty"] = {
+    title:"Что перевозим: станки, сейфы, поддоны, мебель",
+    desc:"Станки, сейфы, банкоматы, принтеры, холодильное оборудование, кофейные аппараты, мебель, поддоны, мототехника. Минск, РБ, РФ.",
+    render:function(){
+      var items = [
+        ["Станки","Вес, габариты и точка установки: пол, проём, подъезд к двери."],
+        ["Сейфы","Вес и этаж. От этого зависит число грузчиков и время работы."],
+        ["Банкоматы","Вес, место установки, нужен ли проход через дверной проём."],
+        ["Принтеры и оргтехника","Короба и паллеты. Возим на склад и в офис."],
+        ["Холодильное оборудование","Витрины, шкафы, камеры. Перевозка стоя, без наклона."],
+        ["Кофейные аппараты","Один аппарат или партия. Подъём с земли через гидроборт."],
+        ["Игровые автоматы","Корпус целиком, с заездом в кузов по гидроборту."],
+        ["Мебель","Квартира, офис, дача. Мебель и бытовая техника."],
+        ["Поддоны и короба","Поставки на склады маркетплейсов и в торговые точки."],
+        ["Мотоциклы и квадроциклы","Заезд техники в кузов по гидроборту."],
+        ["Садовая техника","Газонокосилки, культиваторы, мотоблоки."],
+        ["Грузы из фуры","Перегрузка из фуры, контейнера или другой машины."]
+      ];
+      return '' +
+      '<section class="phero"><div class="wrap">' +
+        '<span class="crumbs"><a href="#/">Главная</a> / Что возим</span>' +
+        '<h1>Что возим</h1>' +
+        '<p>Список грузов, с которыми работаем чаще всего. Напротив каждого то, что мы уточняем перед выездом: от этих деталей зависит машина, время и цена.</p>' +
+      '</div></section>' +
+      '<section><div class="wrap">' +
+        '<ul class="obj">' + items.map(function(it){
+          return '<li><b>'+it[0]+'</b><p>'+it[1]+'</p></li>';
+        }).join("") + '</ul>' +
+        '<div class="note" style="margin-top:44px;max-width:54ch"><b>Груза нет в списке?</b>Возим разовые и нестандартные грузы. Позвоните, опишите вес и габариты, ответим, берёмся или нет.</div>' +
+      '</div></section>' +
+      ctaBand();
+    }
+  };
+
+  PAGES["ceny"] = {
+    title:"Как считается цена перевозки",
+    desc:"Цена перевозки зависит от адресов, веса, времени и грузчиков. Считаем по телефону до выезда машины. Минск, РБ, РФ.",
+    render:function(){
+      return '' +
+      '<section class="phero"><div class="wrap">' +
+        '<span class="crumbs"><a href="#/">Главная</a> / Цены</span>' +
+        '<h1>Как считается цена</h1>' +
+        '<p>Тарифа за час или за километр на этом сайте нет намеренно: одна и та же машина на два часа и на восемь стоит по-разному. Ниже то, из чего складывается сумма, чтобы вы могли прикинуть её до звонка.</p>' +
+      '</div></section>' +
+      '<section><div class="wrap split">' +
+        '<div>' +
+          '<table class="pf">' +
+            '<tr><td>Адреса</td><td>Погрузка и выгрузка: район, расстояние, подъезд к воротам.</td></tr>' +
+            '<tr><td>Вес и габариты</td><td>Поддон, станок, сейф или коробки. От этого зависит машина.</td></tr>' +
+            '<tr><td>Время</td><td>Погрузка, дорога, ожидание на складе или в очереди на выгрузке.</td></tr>' +
+            '<tr><td>Грузчики</td><td>Сколько человек нужно на погрузку и выгрузку, есть ли лифт.</td></tr>' +
+            '<tr><td>Погрузка с земли</td><td>Нужен ли гидроборт и рохля вместо рампы и техники склада.</td></tr>' +
+            '<tr><td>Маршрут</td><td>Город, область, межгород по РБ или рейс в Россию.</td></tr>' +
+          '</table>' +
+        '</div>' +
+        '<div>' +
+          '<div class="note"><b>Цену называем до выезда</b>Сумма не меняется на месте из-за подъёма на этаж или отсутствия рампы: это учтено в расчёте.</div>' +
+          '<div class="note" style="margin-top:28px"><b>Что подготовить к звонку</b>Адрес погрузки, адрес выгрузки, вес груза, габариты, этаж и лифт, желаемое время.</div>' +
+          '<div style="margin-top:32px"><a class="btn" href="' + PHONE_LINK + '">Рассчитать по телефону</a></div>' +
+        '</div>' +
+      '</div></section>' +
+      ctaBand();
+    }
+  };
+
+  PAGES["o-nas"] = {
+    title:"О нас: ИП Шкель Максим Фомич, Минск",
+    desc:"ИП Шкель Максим Фомич: грузоперевозки с гидробортом и рохлей. Минск, Фрунзенский район. Работаем по Беларуси и в Россию.",
+    render:function(){
+      return '' +
+      '<section class="phero"><div class="wrap">' +
+        '<span class="crumbs"><a href="#/">Главная</a> / О нас</span>' +
+        '<h1>ИП Шкель Максим Фомич</h1>' +
+        '<p>Грузоперевозки в Минске и по Беларуси. Машина с гидробортом, рохля, грузчики по вызову. Работаем с частными заказчиками, магазинами, складами и производством.</p>' +
+      '</div></section>' +
+      '<section><div class="wrap split">' +
+        '<div>' +
+          '<span class="label">Техника и люди</span>' +
+          '<ul class="inc" style="margin-top:18px">' +
+            '<li><span>Машина с гидробортом: погрузка с земли без рампы и крана</span></li>' +
+            '<li><span>Рохля в кузове: поддоны и тяжёлые ящики</span></li>' +
+            '<li><span>Профессиональные грузчики по вызову</span></li>' +
+            '<li><span>Работа на складах без своей техники</span></li>' +
+            '<li><span>Перегрузка из фуры, контейнера, другой машины</span></li>' +
+          '</ul>' +
+          '<p style="margin-top:32px;color:var(--ink-soft);max-width:48ch">Работаем по Минску и области, по областным городам Беларуси и в Россию. Забираем грузы со СВХ и таможни, возим в аэропорт и обратно, доставляем на склады Wildberries и OZON.</p>' +
+        '</div>' +
+        '<div>' +
+          '<div class="note"><b>Кто отвечает за перевозку</b>Договор и документы на груз оформляет ИП Шкель Максим Фомич. На связи водитель, который везёт ваш груз.</div>' +
+          '<div class="note" style="margin-top:28px"><b>Где работаем</b>Минск, Фрунзенский район. Выезд по городу и области, рейсы по РБ и в РФ.</div>' +
+          '<div style="margin-top:32px"><a class="btn" href="' + PHONE_LINK + '">' + PHONE_DISPLAY + '</a></div>' +
+        '</div>' +
+      '</div></section>' +
+      ctaBand();
+    }
+  };
+
+  PAGES["kontakty"] = {
+    title:"Контакты: грузоперевозки в Минске, +375 29 360-36-03",
+    desc:"Телефон +375 29 360-36-03. Минск, Фрунзенский район. Грузоперевозки с гидробортом по Минску, Беларуси и в Россию.",
+    render:function(){
+      return '' +
+      '<section class="phero"><div class="wrap">' +
+        '<span class="crumbs"><a href="#/">Главная</a> / Контакты</span>' +
+        '<h1>Связаться и заказать машину</h1>' +
+        '<p>Заявки принимаем по телефону: так быстрее всего назвать цену, потому что сразу понятны адреса и вес груза.</p>' +
+      '</div></section>' +
+      '<section><div class="wrap split">' +
+        '<div>' +
+          '<span class="label">Телефон</span>' +
+          '<a class="tel-big" href="' + PHONE_LINK + '" style="margin-top:14px;display:inline-block">' + PHONE_DISPLAY + '</a>' +
+          '<div style="margin-top:28px"><a class="btn" href="' + PHONE_LINK + '">Позвонить</a></div>' +
+          '<div style="margin-top:44px">' +
+            '<span class="label">Что сказать в первом звонке</span>' +
+            '<ul class="inc" style="margin-top:16px">' +
+              '<li><span>Адрес погрузки и адрес выгрузки</span></li>' +
+              '<li><span>Что за груз: поддон, станок, сейф, мебель, коробки</span></li>' +
+              '<li><span>Вес и габариты</span></li>' +
+              '<li><span>Этаж, лифт, есть ли рампа</span></li>' +
+              '<li><span>На какое время нужна машина</span></li>' +
+            '</ul>' +
+          '</div>' +
+        '</div>' +
+        '<div>' +
+          '<span class="label">Адрес и география</span>' +
+          '<div class="note" style="margin-top:18px"><b>Минск, Фрунзенский район</b>Подача машины по городу и пригороду, выезд по Минской области.</div>' +
+          '<div class="note" style="margin-top:26px"><b>Межгород</b>Областные города Беларуси, рейсы в Российскую Федерацию.</div>' +
+          '<div class="note" style="margin-top:26px"><b>Документы</b>Перевозчик: ИП Шкель Максим Фомич, Минск.</div>' +
+          '<p style="margin-top:30px"><a class="label" style="border-bottom:1px solid var(--line)" href="https://www.google.com/maps/search/?api=1&amp;query=%D0%A4%D1%80%D1%83%D0%BD%D0%B7%D0%B5%D0%BD%D1%81%D0%BA%D0%B8%D0%B9+%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%2C+%D0%9C%D0%B8%D0%BD%D1%81%D0%BA" target="_blank" rel="noopener">Фрунзенский район на карте &#8599;</a></p>' +
+        '</div>' +
+      '</div></section>' +
+      ctaBand();
+    }
+  };
+
+  /* ---------- роутер ---------- */
+  var app = document.getElementById("app");
+  var mnav = document.getElementById("mnav");
+  var burger = document.getElementById("burger");
+
+  function currentRoute(){
+    var h = location.hash || "";
+    return h.replace(/^#\/?/, "").replace(/\/$/, "");
+  }
+
+  function setNav(route){
+    var links = document.querySelectorAll('.nav a, .mnav a');
+    for(var i=0;i<links.length;i++){
+      var href = links[i].getAttribute("href") || "";
+      var target = href.replace(/^#\/?/, "");
+      var active = (target === route) || (target === "uslugi" && route.indexOf("uslugi/") === 0);
+      if(active){ links[i].setAttribute("aria-current","page"); }
+      else { links[i].removeAttribute("aria-current"); }
+    }
+  }
+
+  function setMeta(page){
+    document.title = page.title;
+    var m = document.querySelector('meta[name="description"]');
+    if(m) m.setAttribute("content", page.desc);
+    var og = document.querySelector('meta[property="og:title"]');
+    if(og) og.setAttribute("content", page.title);
+  }
+
+  function markReveals(){
+    var els = app.querySelectorAll(".sec-head, .svc, .steps, .dest, .obj, .pf, .related, .inc");
+    for(var i=0;i<els.length;i++) els[i].classList.add("reveal");
+  }
+
+  function observeReveals(){
+    var els = document.querySelectorAll(".reveal");
+    if(!("IntersectionObserver" in window)){ return; }
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); }
+      });
+    },{rootMargin:"0px 0px -8% 0px",threshold:0.05});
+    for(var i=0;i<els.length;i++) io.observe(els[i]);
+  }
+
+  function bootScheme(){
+    var el = document.getElementById("scheme");
+    if(!el) return;
+    if(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches){
+      el.classList.add("live"); return;
+    }
+    setTimeout(function(){ el.classList.add("live"); }, 260);
+  }
+
+  function render(){
+    var route = currentRoute();
+    var page = PAGES[route] || PAGES["uslugi"];
+    app.innerHTML = page.render();
+    setMeta(page);
+    setNav(route);
+    window.scrollTo(0,0);
+    mnav.classList.remove("open");
+    burger.setAttribute("aria-expanded","false");
+    markReveals();
+    observeReveals();
+    bootScheme();
+  }
+
+  burger.addEventListener("click", function(){
+    var open = mnav.classList.toggle("open");
+    burger.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+
+  window.addEventListener("hashchange", render);
+
+  document.addEventListener("visibilitychange", function(){
+    var el = document.getElementById("scheme");
+    if(!el) return;
+    el.style.animationPlayState = document.hidden ? "paused" : "running";
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
